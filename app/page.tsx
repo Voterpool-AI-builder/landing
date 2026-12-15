@@ -43,7 +43,7 @@ const featureIconProps = {
 
 const features: Feature[] = [
   {
-    title: 'Nothing to keep alive',
+    title: 'No session to keep alive',
     description:
       'Every call stands alone. No sessions to manage, no connection pools to drain, no state to lose on restart. Your agent calls the decision API and gets an answer — the tool catalog is a static, cacheable registry.',
     chip: 'No sessions',
@@ -407,7 +407,7 @@ export default function Home(): JSX.Element {
                   {
                     n: '02',
                     title: 'Decisions you can prove',
-                    text: 'Every decision lands in one atomic operation — double-voting is structurally impossible. The record is still there years later.',
+                    text: 'Every decision lands in one atomic operation — double-voting is structurally impossible. The record is append-only: it can’t be rewritten.',
                     icon: (
                       <svg
                         width="19"
@@ -830,7 +830,7 @@ export default function Home(): JSX.Element {
           <Reveal className="max-w-3xl">
             <Kicker>Reliability</Kicker>
             <h2 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
-              A decision you can still prove in ten years.
+              A decision you can’t rewrite.
             </h2>
             <p className="mt-4 leading-relaxed text-slate-600 dark:text-slate-300">
               An agent’s decision has to hold up years later. So every

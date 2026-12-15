@@ -25,7 +25,7 @@ const STATS = [
   {
     value: 1,
     suffix: '',
-    label: 'static binary — deploy it anywhere',
+    label: 'static binary — one binary for any Linux box',
   },
 ];
 
@@ -44,8 +44,8 @@ export default function HeroClient() {
         >
           {/* nowrap-спаны: перенос возможен только между фразами,
               слово agents никогда не остаётся одиноким */}
-          <span className="whitespace-nowrap">AI agents</span>{' '}
-          <span className="whitespace-nowrap">that decide</span>
+          <span className="whitespace-nowrap">Consensus for</span>{' '}
+          <span className="whitespace-nowrap">AI agents</span>
           <br />
           <WordCycler />
         </motion.h1>
